@@ -16,3 +16,6 @@ Undergraduate students, teaching assistants, and course coordinators.
 - Faster access: All course files stay in one predictable place throughout the semester.
 - No duplicate versions: Students always download the latest approved slides and announcements.
 - Better exam prep: Past materials and summaries remain archived for upcoming cohorts.
+
+## Team Reflection
+Through this mini project, we learned how to collaborate on GitHub without overwriting each other's work by using separate branches, commits, and Pull Requests. Organizing tasks with GitHub Issues helped us divide the work clearly from the start. The easiest step was creating the repository and editing files directly through the GitHub web interface. The most challenging part at first was understanding how Pull Requests and peer reviews work before merging into the main branch, but reviewing each other's changes made the workflow clear.
